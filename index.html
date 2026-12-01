@@ -6,7 +6,7 @@
 <title>Kosmetika a laminace obočí Pardubice | Sabi</title>
 <meta name="description" content="Kosmetický salon Sabi v Pardubicích, Palác Hybských. Kosmetická ošetření pleti, laminace a úprava obočí. Ceník a online rezervace termínu.">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#7b4a5d">
+<meta name="theme-color" content="#725b48">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237b4a5d'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23fff'%3ES%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="cs_CZ">
@@ -48,26 +48,27 @@
    rezervace jako výrazný pruh uprostřed stránky.
    ===================================================================== */
 :root {
-  /* Barvy (světlý režim) */
-  --bg: #faf8f8;          /* pozadí stránky */
-  --surface: #f2ecee;     /* plochy, karty, pruhy */
-  --line: #e2d8dc;        /* tenké linky */
-  --ink: #2b2326;         /* hlavní text */
-  --muted: #74686d;       /* doplňkový text */
-  --accent: #7b4a5d;      /* značková barva: tlačítka, odkazy */
-  --accent-ink: #ffffff;  /* text na značkové barvě */
-  --accent-soft: #ead9e0; /* jemný podklad značkové barvy */
+  /* Barvy (světlý režim) – paleta: Deep Mocha #403329, Warm Walnut #725B48,
+     Mushroom Taupe #A99A89, Soft Sand #D8C8B5, Warm Ivory #F1E9DC */
+  --bg: #f1e9dc;          /* pozadí stránky (Warm Ivory) */
+  --surface: #ece3d6;     /* plochy, karty, pruhy (Ivory do Sand) */
+  --line: #d8c8b5;        /* tenké linky (Soft Sand) */
+  --ink: #403329;         /* hlavní text (Deep Mocha) */
+  --muted: #725b48;       /* doplňkový text (Warm Walnut) */
+  --accent: #725b48;      /* značková barva: tlačítka, odkazy (Warm Walnut) */
+  --accent-ink: #f1e9dc;  /* text na značkové barvě (Warm Ivory) */
+  --accent-soft: #e5d9c8; /* jemný podklad značkové barvy (Soft Sand, zesvětlený kvůli čitelnosti) */
   --note: #8a5a00;        /* chybové hlášky */
-  --note-bg: #fbefd6;
+  --note-bg: #f5e6cc;
 
   /* Fonty */
   --font-display: "Cormorant", "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --font-body: "Jost", "Helvetica Neue", Arial, sans-serif;
 
   /* Obrázky: zatím jemné výplně, později url('fotky/hero.jpg') apod. */
-  --img-hero: radial-gradient(120% 90% at 70% 20%, #ead9e0 0%, #e4dadd 45%, #d9cdd2 100%);
-  --img-about: linear-gradient(160deg, #e9e1e4 0%, #d8c9cf 100%);
-  --img-brow: linear-gradient(200deg, #efe7ea 0%, #dccdd3 100%);
+  --img-hero: radial-gradient(120% 90% at 70% 20%, #e5d9c8 0%, #d8c8b5 50%, #a99a89 100%);
+  --img-about: linear-gradient(160deg, #e5d9c8 0%, #c4b4a1 100%);
+  --img-brow: linear-gradient(200deg, #ece3d6 0%, #d8c8b5 100%);
 
   /* Tvar a rozměry */
   --radius: 2px;
@@ -77,20 +78,20 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #1b1719; --surface: #251f22; --line: #3a3135; --ink: #f1eaed; --muted: #b3a6ab;
-    --accent: #d7a7b9; --accent-ink: #1b1719; --accent-soft: #3b2a31; --note: #f2c76e; --note-bg: #3a2e14;
-    --img-hero: radial-gradient(120% 90% at 70% 20%, #4a3740 0%, #33282d 50%, #261f22 100%);
-    --img-about: linear-gradient(160deg, #3a2f34 0%, #2a2226 100%);
-    --img-brow: linear-gradient(200deg, #3d3136 0%, #2b2327 100%);
+    --bg: #2a211a; --surface: #352a22; --line: #4d3f33; --ink: #f1e9dc; --muted: #b8a996;
+    --accent: #d8c8b5; --accent-ink: #2a211a; --accent-soft: #403329; --note: #f2c76e; --note-bg: #3a2e14;
+    --img-hero: radial-gradient(120% 90% at 70% 20%, #725b48 0%, #4a3b2f 50%, #2f251d 100%);
+    --img-about: linear-gradient(160deg, #5a4838 0%, #352a22 100%);
+    --img-brow: linear-gradient(200deg, #4a3b2f 0%, #2f251d 100%);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #1b1719; --surface: #251f22; --line: #3a3135; --ink: #f1eaed; --muted: #b3a6ab;
-  --accent: #d7a7b9; --accent-ink: #1b1719; --accent-soft: #3b2a31; --note: #f2c76e; --note-bg: #3a2e14;
-  --img-hero: radial-gradient(120% 90% at 70% 20%, #4a3740 0%, #33282d 50%, #261f22 100%);
-  --img-about: linear-gradient(160deg, #3a2f34 0%, #2a2226 100%);
-  --img-brow: linear-gradient(200deg, #3d3136 0%, #2b2327 100%);
+  --bg: #2a211a; --surface: #352a22; --line: #4d3f33; --ink: #f1e9dc; --muted: #b8a996;
+  --accent: #d8c8b5; --accent-ink: #2a211a; --accent-soft: #403329; --note: #f2c76e; --note-bg: #3a2e14;
+  --img-hero: radial-gradient(120% 90% at 70% 20%, #725b48 0%, #4a3b2f 50%, #2f251d 100%);
+  --img-about: linear-gradient(160deg, #5a4838 0%, #352a22 100%);
+  --img-brow: linear-gradient(200deg, #4a3b2f 0%, #2f251d 100%);
   color-scheme: dark;
 }
 
