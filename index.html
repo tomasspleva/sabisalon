@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kosmetika a laminace obočí Pardubice | SH touch</title>
-<meta name="description" content="Kosmetický salon SH touch v Pardubicích, Palác Hybských. Kosmetická ošetření pleti, laminace a úprava obočí. Ceník a online rezervace termínu.">
+<meta name="description" content="Kosmetický salon SH touch v Pardubicích, Palác Hybských. Kosmetická ošetření pleti, laminace a úprava obočí. Online rezervace termínu.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#725b48">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
@@ -156,16 +156,15 @@ nav.main .btn { padding: 11px 20px; color: var(--accent-ink); }
 .hero .photo { aspect-ratio: 4 / 5; background-image: var(--img-hero); border-top-left-radius: 220px 240px; }
 @media (max-width: 820px) { .hero .wrap { grid-template-columns: 1fr; } .hero .photo { aspect-ratio: 5 / 4; border-top-left-radius: 160px; } }
 
-/* služby a ceník */
+/* služby */
 .services { background: var(--surface); }
 .price-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 5vw, 64px); }
 @media (max-width: 820px) { .price-groups { grid-template-columns: 1fr; } }
 .price-group h3 { padding-bottom: 12px; border-bottom: 1px solid var(--ink); margin-bottom: 4px; }
 .price-group > p { color: var(--muted); font-size: .95rem; margin: 10px 0 8px; }
 .price-list { list-style: none; margin: 0; padding: 0; }
-.price-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 20px; padding-block: 16px; border-bottom: 1px solid var(--line); }
+.price-list li { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px 20px; padding-block: 16px; border-bottom: 1px solid var(--line); }
 .price-list .name { font-weight: 400; }
-.price-list .price { font-family: var(--font-display); font-size: 1.35rem; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .price-list .desc { grid-column: 1 / -1; font-size: .9rem; color: var(--muted); }
 .price-list .dur { color: var(--muted); font-size: .85rem; font-weight: 300; margin-left: 6px; white-space: nowrap; }
 .services-note { margin-top: 32px; font-size: .9rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
@@ -272,7 +271,7 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
     <a class="logo" href="#uvod" aria-label="SH touch, úvod"><svg aria-hidden="true" focusable="false"><use href="#logo-sh-touch"/></svg></a>
     <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav class="main" id="menu">
-      <a href="#sluzby">Služby a ceník</a>
+      <a href="#sluzby">Služby</a>
       <a href="#o-nas">O nás</a>
       <a href="#kontakt">Kontakt</a>
       <a class="btn" href="#rezervace">Rezervovat termín</a>
@@ -290,11 +289,11 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
         <p class="lead">Kosmetická ošetření na míru vaší pleti a laminace obočí, která vydrží týdny. Termín si vyberete online během minuty.</p>
         <div class="hero-actions">
           <a class="btn" href="#rezervace">Rezervovat online</a>
-          <a class="btn ghost" href="#sluzby">Prohlédnout ceník</a>
+          <a class="btn ghost" href="#sluzby">Prohlédnout služby</a>
         </div>
         <div class="hero-facts">
-          <span>Laminace obočí od 790 Kč</span>
-          <span>Ošetření pleti od 890 Kč</span>
+          <span>Laminace obočí</span>
+          <span>Ošetření pleti</span>
           <span>Palác Hybských, Pardubice</span>
         </div>
       </div>
@@ -302,11 +301,11 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
     </div>
   </section>
 
-  <!-- SLUŽBY A CENÍK -->
+  <!-- SLUŽBY -->
   <section class="services" id="sluzby">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">Služby a ceník</p>
+        <p class="eyebrow">Služby</p>
         <h2>Co pro vás děláme</h2>
         <p class="lead">U každé služby uvádíme orientační délku, abyste věděla, kolik času si vyhradit.</p>
       </div>
@@ -315,20 +314,20 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
           <h3>Kosmetická ošetření</h3>
           <p>Každé ošetření začíná krátkou konzultací a diagnostikou pleti.</p>
           <ul class="price-list">
-            <li><span class="name">Základní ošetření pleti <span class="dur">60 min</span></span><span class="price">890 Kč</span><span class="desc">Odlíčení, peeling, maska a krém podle typu pleti.</span></li>
-            <li><span class="name">Hloubkové čištění <span class="dur">90 min</span></span><span class="price">1 190 Kč</span><span class="desc">Ultrazvuková špachtle, ruční čištění, zklidňující maska.</span></li>
-            <li><span class="name">Hydratační ošetření <span class="dur">75 min</span></span><span class="price">1 090 Kč</span><span class="desc">Pro suchou a unavenou pleť, s masáží obličeje.</span></li>
-            <li><span class="name">Masáž obličeje, krku a dekoltu <span class="dur">30 min</span></span><span class="price">490 Kč</span><span class="desc">Samostatně nebo jako doplněk k ošetření.</span></li>
+            <li><span class="name">Základní ošetření pleti <span class="dur">60 min</span></span><span class="desc">Odlíčení, peeling, maska a krém podle typu pleti.</span></li>
+            <li><span class="name">Hloubkové čištění <span class="dur">90 min</span></span><span class="desc">Ultrazvuková špachtle, ruční čištění, zklidňující maska.</span></li>
+            <li><span class="name">Hydratační ošetření <span class="dur">75 min</span></span><span class="desc">Pro suchou a unavenou pleť, s masáží obličeje.</span></li>
+            <li><span class="name">Masáž obličeje, krku a dekoltu <span class="dur">30 min</span></span><span class="desc">Samostatně nebo jako doplněk k ošetření.</span></li>
           </ul>
         </div>
         <div class="price-group">
           <h3>Obočí a řasy</h3>
           <p>Laminace srovná a zafixuje chloupky do požadovaného tvaru na 6 až 8 týdnů.</p>
           <ul class="price-list">
-            <li><span class="name">Laminace obočí <span class="dur">45 min</span></span><span class="price">790 Kč</span><span class="desc">Včetně vyživujícího séra na závěr.</span></li>
-            <li><span class="name">Laminace obočí s barvením a úpravou <span class="dur">60 min</span></span><span class="price">990 Kč</span><span class="desc">Nejčastější volba: tvar, barva i laminace najednou.</span></li>
-            <li><span class="name">Úprava a barvení obočí <span class="dur">30 min</span></span><span class="price">350 Kč</span><span class="desc">Vytrhání, zastřižení a barva podle typu obličeje.</span></li>
-            <li><span class="name">Barvení řas <span class="dur">20 min</span></span><span class="price">250 Kč</span><span class="desc">Lze spojit s jakoukoli službou.</span></li>
+            <li><span class="name">Laminace obočí <span class="dur">45 min</span></span><span class="desc">Včetně vyživujícího séra na závěr.</span></li>
+            <li><span class="name">Laminace obočí s barvením a úpravou <span class="dur">60 min</span></span><span class="desc">Nejčastější volba: tvar, barva i laminace najednou.</span></li>
+            <li><span class="name">Úprava a barvení obočí <span class="dur">30 min</span></span><span class="desc">Vytrhání, zastřižení a barva podle typu obličeje.</span></li>
+            <li><span class="name">Barvení řas <span class="dur">20 min</span></span><span class="desc">Lze spojit s jakoukoli službou.</span></li>
           </ul>
         </div>
       </div>
